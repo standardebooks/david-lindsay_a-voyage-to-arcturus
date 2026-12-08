@@ -31,15 +31,15 @@
 		<dc:title id="title">A Voyage to Arcturus</dc:title>
 		<meta property="file-as" refines="#title">Voyage to Arcturus, A</meta>
 		<dc:subject id="subject-1">Science fiction</dc:subject>
-		<dc:subject id="subject-2">Psychological fiction</dc:subject>
-		<dc:subject id="subject-3">Quests (Expeditions)--Fiction</dc:subject>
-		<dc:subject id="subject-4">Life on other planets--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85118629</meta>
+		<dc:subject id="subject-2">Psychological fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85108438</meta>
+		<dc:subject id="subject-3">Quests (Expeditions)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008110314</meta>
+		<dc:subject id="subject-4">Life on other planets--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008106912</meta>
 		<meta property="schema:genre">Fantasy</meta>
